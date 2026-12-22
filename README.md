@@ -1,32 +1,59 @@
-# Vedant Agnihotri
+[![Vedant Agnihotri · Machine Learning Engineer at ANNAM.AI · Computer vision](./field-vision.svg)](https://vedagn18.github.io/)
 
-**Machine Learning Engineer at ANNAM.AI** · Computer vision and full-stack engineering
+<p align="center">
+  <a href="https://vedagn18.github.io/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://vedagn18.github.io/vedant-agnihotri.pdf"><strong>Résumé</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/vedant-agnihotri-5527381a0"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:09vedantagnihotri1@gmail.com"><strong>Email</strong></a>
+</p>
 
-[Portfolio & project tours](https://vedagn18.github.io/) · [Résumé (PDF)](https://vedagn18.github.io/vedant-agnihotri.pdf) · [LinkedIn](https://www.linkedin.com/in/vedant-agnihotri-5527381a0) · [Email](mailto:09vedantagnihotri1@gmail.com)
+I build computer vision systems for agriculture at **ANNAM.AI**. I train models to spot crop diseases in field photos and build the software people use to review, label and audit those images.
 
-I work on crop disease detection and the tools people use to review field photos. I expanded disease classification from **7 to 61 crops** and improved top-1 accuracy from **55.4% to 84.5%** on a held-out set of field photos. [See the field tests →](https://vedagn18.github.io/#disease)
+## Crop disease detection
 
-## What I’ve shipped
+I expanded disease classification from **7 to 61 crops**. On a held-out set of field photos, top-1 accuracy improved by **29.1 percentage points**.
 
-| Project | What I worked on |
+[![Crop coverage grew from 7 to 61. Field test accuracy rose from 55.4% to 84.5%.](./field-tests.svg)](https://vedagn18.github.io/#disease)
+
+[Field tests →](https://vedagn18.github.io/#disease) &nbsp; · &nbsp; [Try the app →](https://model.annam.ai/disease-detection)
+
+## Tools I shipped
+
+**[Data Audit](https://audit.annam.ai/)** &nbsp; `Computer vision` &nbsp; `APIs`<br>
+I trained six models and built the website and APIs. Reviewers can check **500 photos** at once for crop presence, image quality and plant health. [Watch the tour →](https://vedagn18.github.io/#audit)
+
+**[CropSense](https://vedagn18.github.io/#dashboard)** &nbsp; `Data visualization`<br>
+I built a dashboard for **14.3 million uploads** across **465 crop types**. Reviewers can trace a weekly spike down to a state, a crop and the images behind it.
+
+**[AgriClean](https://vedagn18.github.io/#agriclean)** &nbsp; `Backend`<br>
+I designed a queue that keeps two people from claiming the same photo. **29 reviewers** completed **386,379 reviews** from a pool of 6.8 million images.
+
+**[Conotation](https://www.npmjs.com/package/conotation)** &nbsp; `TypeScript` &nbsp; `React`<br>
+I built one-click leaf outlines and batch review tools. [See both sides of the workflow](https://vedagn18.github.io/#annotation) or annotate your own images locally.
+
+```sh
+npm install -g conotation
+conotation
+```
+
+## Code to explore
+
+| Repository | What you can try |
 | --- | --- |
-| [Data Audit](https://audit.annam.ai/) | Trained six vision models and shipped the website and APIs. Reviewers can check up to 500 photos at a time for crop presence, image quality and plant health. |
-| [CropSense](https://vedagn18.github.io/#dashboard) | Built a dashboard covering 14.3 million uploads across 465 crop types. Reviewers can trace a weekly spike to a state, crop and individual photo. |
-| [Conotation](https://www.npmjs.com/package/conotation) | Developed one-click leaf outlines and batch review tools. The npm package lets you annotate images locally without uploading them. |
-| [AgriClean](https://vedagn18.github.io/#agriclean) | Designed a shared queue for 6.8 million images so two reviewers couldn’t claim the same photo. 29 reviewers completed 386,379 reviews. |
-
-## Code you can run
-
-- [Zucchini leaf segmentation](https://github.com/VED2380/Zucchini-Leaf-Instance-Segmentation) — Segment individual leaves and try the interactive leaf counter.
-- [Respiratory sound classification](https://github.com/VED2380/Respiratory-Sound-Classification) — Classify 6,898 audio samples into four categories and evaluate on separate patients using 10-fold cross-validation.
-- [Real-time sign language detection](https://github.com/VED2380/Realtime-Sign-Language-Detection-) — Train a gesture classifier and turn webcam input into text or speech.
+| [Zucchini leaf segmentation](https://github.com/VED2380/Zucchini-Leaf-Instance-Segmentation) | Separate overlapping leaves and run the interactive leaf counter. |
+| [Respiratory sound classification](https://github.com/VED2380/Respiratory-Sound-Classification) | Explore 6,898 audio samples and evaluate predictions across patients. |
+| [Sign language recognition](https://github.com/VED2380/Realtime-Sign-Language-Detection-) | Train a gesture classifier and turn webcam input into text or speech. |
 
 ## Research
 
-**Infrared image augmentation with conditional diffusion** · Full paper accepted at MMM 2027
+**Infrared image augmentation with conditional diffusion**<br>
+`MMM 2027` · Accepted full paper · Second author
 
-As second author, I wrote the training and image generation pipeline. We varied how objects appear in thermal images while preserving their shape.
+How do you change an object’s thermal appearance while keeping its shape intact? I wrote the training and image generation pipeline for this work at ANNAM.AI. [Research notes →](https://vedagn18.github.io/#research)
 
-[When should a model abstain?](https://vedagn18.github.io/#unknowns) In 23 comparisons, adding confidence to a distance-based rule showed no clear improvement. I kept the simpler rule.
+**[When should a model abstain?](https://vedagn18.github.io/#unknowns)**<br>
+Across 23 comparisons, adding confidence to a distance-based rule showed no clear improvement. I kept the simpler rule.
 
-**Tools I use** · Python, PyTorch, OpenCV, TypeScript, React, Node.js, SQL and AWS
+---
+
+**Daily tools** &nbsp; `Python` `PyTorch` `OpenCV` `TypeScript` `React` `Node.js` `SQL` `AWS`
