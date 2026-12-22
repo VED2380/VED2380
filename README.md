@@ -46,6 +46,11 @@ conotation
 
 ## Research
 
+**[Deep Spectrogram Learning for Intelligent Classification of Respiratory Disorders](https://doi.org/10.1080/08839514.2026.2700890)**<br>
+**First author** · *Applied Artificial Intelligence*, 40(1), 2026
+
+I studied how deep learning can classify respiratory disorders from spectrograms, which show how the frequencies in a breathing sound change over time.
+
 **Infrared image augmentation with conditional diffusion**<br>
 `MMM 2027` · Accepted full paper · Second author
 
