@@ -11,9 +11,11 @@ I build computer vision systems for agriculture at **ANNAM.AI**. I train models 
 
 ## Crop disease detection
 
-I expanded disease classification from **7 to 61 crops**. On a held-out set of field photos, top-1 accuracy improved by **29.1 percentage points**.
+I scaled crop disease classification from **7 to 61 crops and 59 to 372 classes**. The 372-class model achieved **91.8% overall top-1 accuracy** on 59,536 held-out images after excluding matches to training and validation data.
 
-[![Crop coverage grew from 7 to 61. Field test accuracy rose from 55.4% to 84.5%.](./field-tests.svg)](https://vedagn18.github.io/#disease)
+[![Top-1 accuracy on the combined benchmark rose from 81.0% to 91.8%, field accuracy from 55.1% to 84.4%, and lab accuracy moved from 97.2% to 96.5%.](./field-tests.svg)](https://vedagn18.github.io/#disease)
+
+Compared with the 322-class model, field accuracy rose from **55.1% to 84.4%** while lab accuracy stayed above 96% (97.2% to 96.5%). The benchmark combines 22,943 field photos and 36,593 lab photos, weighted equally per image. These scores compare model configurations before the final retraining.
 
 [Field tests →](https://vedagn18.github.io/#disease) &nbsp; · &nbsp; [Try the app →](https://model.annam.ai/disease-detection)
 

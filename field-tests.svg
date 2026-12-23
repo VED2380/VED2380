@@ -1,6 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="174" viewBox="0 0 1000 174">
-<rect width="1000" height="174" rx="18" fill="#0d1c1d"/>
-<text x="32" y="43" fill="#a3c8bd" font-family="Consolas,monospace" font-size="18" letter-spacing="1.4">CROPS COVERED</text><text x="362" y="43" fill="#a3c8bd" font-family="Consolas,monospace" font-size="18" letter-spacing="1.4">FIELD TEST  /  TOP-1 ACCURACY</text>
-<text x="32" y="129" font-family="Georgia,serif" font-size="72" fill="#faf6e9">7 <tspan fill="#ffdb61">→</tspan> 61</text>
-<path d="M304 26V148" stroke="#365052"/>
-<g transform="translate(362 80)"><text x="0" y="7" fill="#faf6e9" font-family="Consolas,monospace" font-size="21" letter-spacing="0">Before</text><rect x="105" y="-11" width="392" height="22" rx="4" fill="#223738"/><rect x="105" y="-11" width="217.168" height="22" rx="4" fill="#75bfb0"/><text x="515" y="9" fill="#faf6e9" font-family="Consolas,monospace" font-size="26" letter-spacing="0">55.4%</text></g><g transform="translate(362 128)"><text x="0" y="7" fill="#faf6e9" font-family="Consolas,monospace" font-size="21" letter-spacing="0">After</text><rect x="105" y="-11" width="392" height="22" rx="4" fill="#223738"/><rect x="105" y="-11" width="331.24" height="22" rx="4" fill="#ffdb61"/><text x="515" y="9" fill="#ffdb61" font-family="Consolas,monospace" font-size="26" letter-spacing="0">84.5%</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="302" viewBox="0 0 1000 302">
+<title>Top-1 accuracy on 59,536 held-out lab and field images</title>
+<rect width="1000" height="302" rx="18" fill="#0d1c1d"/>
+<text x="32" y="44" fill="#a3c8bd" font-family="Consolas,monospace" font-size="23" letter-spacing="1.4">TOP-1 ACCURACY</text><text x="694" y="44" fill="#a3c8bd" font-family="Consolas,monospace" font-size="21" letter-spacing="1.4">BEFORE</text><text x="853" y="44" fill="#a3c8bd" font-family="Consolas,monospace" font-size="21" letter-spacing="1.4">AFTER</text>
+<path d="M32 65H966" stroke="#365052"/>
+<g transform="translate(32 108)">
+<text x="0" y="9" fill="#faf6e9" font-family="Consolas,monospace" font-size="30" letter-spacing="0">Overall</text>
+<rect x="156" y="-16" width="460" height="11" rx="4" fill="#263c39"/><rect x="156" y="5" width="460" height="11" rx="4" fill="#263c39"/>
+<rect x="156" y="-16" width="372.59999999999997" height="11" rx="4" fill="#8bc5bc"/><rect x="156" y="5" width="422.28" height="11" rx="4" fill="#ffdb61"/>
+<text x="662" y="10" fill="#8bc5bc" font-family="Consolas,monospace" font-size="31" letter-spacing="0">81.0%</text><text x="820" y="10" fill="#ffdb61" font-family="Consolas,monospace" font-size="31" letter-spacing="0">91.8%</text>
+</g><g transform="translate(32 182)">
+<text x="0" y="9" fill="#faf6e9" font-family="Consolas,monospace" font-size="30" letter-spacing="0">Field</text>
+<rect x="156" y="-16" width="460" height="11" rx="4" fill="#263c39"/><rect x="156" y="5" width="460" height="11" rx="4" fill="#263c39"/>
+<rect x="156" y="-16" width="253.45999999999998" height="11" rx="4" fill="#8bc5bc"/><rect x="156" y="5" width="388.24" height="11" rx="4" fill="#ffdb61"/>
+<text x="662" y="10" fill="#8bc5bc" font-family="Consolas,monospace" font-size="31" letter-spacing="0">55.1%</text><text x="820" y="10" fill="#ffdb61" font-family="Consolas,monospace" font-size="31" letter-spacing="0">84.4%</text>
+</g><g transform="translate(32 256)">
+<text x="0" y="9" fill="#faf6e9" font-family="Consolas,monospace" font-size="30" letter-spacing="0">Lab</text>
+<rect x="156" y="-16" width="460" height="11" rx="4" fill="#263c39"/><rect x="156" y="5" width="460" height="11" rx="4" fill="#263c39"/>
+<rect x="156" y="-16" width="447.12" height="11" rx="4" fill="#8bc5bc"/><rect x="156" y="5" width="443.9" height="11" rx="4" fill="#ffdb61"/>
+<text x="662" y="10" fill="#8bc5bc" font-family="Consolas,monospace" font-size="31" letter-spacing="0">97.2%</text><text x="820" y="10" fill="#ffdb61" font-family="Consolas,monospace" font-size="31" letter-spacing="0">96.5%</text>
+</g></svg>
